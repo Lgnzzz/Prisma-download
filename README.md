@@ -15,9 +15,7 @@
   <a href="https://github.com/Lgnzzz/Prisma-download/releases">All versions</a>
 </p>
 
-<!-- Add a screenshot: upload screenshot.png to this repository and remove the comment markers below
 <p align="center"><img src="screenshot.png" width="900" alt="Prisma"></p>
--->
 
 ---
 
