@@ -15,7 +15,7 @@
   <a href="https://github.com/Lgnzzz/Prisma-download/releases">All versions</a>
 </p>
 
-<p align="center"><img src="screenshot.png" width="900" alt="Prisma"></p>
+<p align="center"><img src="screenshot-2.png" width="900" alt="Prisma"></p>
 
 ---
 
